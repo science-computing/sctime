@@ -83,8 +83,10 @@ hit rates across deploys — see the comment at the top of that file for the
 the browser's Cache Storage (revalidated per load with a conditional request,
 and `navigator.storage.persist()` is requested), so they survive browser
 restarts and HTTP cache eviction. Since deploys carry the version in the URL
-path, stored parts of other versions are removed after each successful load.
-Companion pages `login.html`,
+path, stored entries of other versions are removed after each successful load.
+`sctime.js`, `qtloader.js` and `qtlogo.svg` are stored the same way (and injected
+from the stored copy), so a failed or login-redirected request cannot leave the
+app without them. Companion pages `login.html`,
 `login_action.html`, and `refresh.html` implement the browser-side session
 login/keepalive flow referenced by `REFRESH_URL_PART`/`KEEPALIVE_URL_PART`
 in [globals.h](../src/globals.h).

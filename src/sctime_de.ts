@@ -204,17 +204,17 @@ Proceed?</source>
 Möchtest Du fortfahren?</translation>
     </message>
     <message>
-        <location filename="deletesettingsdialog.cpp" line="192"/>
+        <location filename="deletesettingsdialog.cpp" line="191"/>
         <source>The file could not be deleted on the server. Error code is %1</source>
         <translation>Die Datei konnte nicht auf dem Server gelöscht werden. Der Fehlerode lautet %1</translation>
     </message>
     <message>
-        <location filename="deletesettingsdialog.cpp" line="214"/>
+        <location filename="deletesettingsdialog.cpp" line="213"/>
         <source>The list of daily settings could not be retrieved from the server. Error code is %1</source>
         <translation>Die Liste der Tageseinstellungen konnte nicht vom Server gelesen werden. Der Fehler Code ist %1</translation>
     </message>
     <message>
-        <location filename="deletesettingsdialog.cpp" line="252"/>
+        <location filename="deletesettingsdialog.cpp" line="251"/>
         <source>The settings for %1 could not be deleted on the server. Error code is %2</source>
         <translation>Die Einstellungen für %1 konnen nicht vom Server gelöscht werden. Der Fehler Code ist %2</translation>
     </message>
@@ -461,7 +461,7 @@ Ende der Pause mit OK.</translation>
         <source>Accounting has been stopped at %1.
 The duration of the current break is %2 minutes.
 Resume work with OK.</source>
-        <translation type="unfinished">Die Zeiterfassung wurde um %1 Uhr angehalten.
+        <translation>Die Zeiterfassung wurde um %1 Uhr angehalten.
 Die Dauer der aktuellen Pause beträgt %2.
 Ende der Pause mit OK.</translation>
     </message>
@@ -908,12 +908,12 @@ Sollte dies ein Problem darstellen, kannst Du unten eine andere Modifikatortaste
     <message>
         <location filename="JSONReader.cpp" line="409"/>
         <source>Query returned %1 columns, expected 1</source>
-        <translation type="unfinished"></translation>
+        <translation>Abfrage lieferte %1 Spalten, erwartet sind 1</translation>
     </message>
     <message>
         <location filename="JSONReader.cpp" line="415"/>
         <source>Query returned more than one row, only the first row is processed</source>
-        <translation type="unfinished"></translation>
+        <translation>Abrage hat mehr alse eine Zeile geliefert, nur die erste zeile wird verarbeitet</translation>
     </message>
     <message>
         <location filename="datasource.cpp" line="141"/>
@@ -1192,74 +1192,74 @@ Please see the Help menu for further information (F1)!</oldsource>
 Beachten Sie bittte die Hilfefunktion für weitere Informationen (F1)!</translation>
     </message>
     <message>
-        <location filename="sctime.cpp" line="159"/>
+        <location filename="sctime.cpp" line="171"/>
         <source>Error on connecting to sctime</source>
         <translation>Fehler beim Verbinden zu sctime</translation>
     </message>
     <message>
-        <location filename="sctime.cpp" line="213"/>
+        <location filename="sctime.cpp" line="265"/>
         <source>Personal accounts</source>
         <translation>Persönliche Konten</translation>
     </message>
     <message>
-        <location filename="sctime.cpp" line="214"/>
+        <location filename="sctime.cpp" line="266"/>
         <source>All accounts</source>
         <translation>Alle Konten</translation>
     </message>
     <message>
-        <location filename="sctime.cpp" line="220"/>
+        <location filename="sctime.cpp" line="272"/>
         <source>sctime </source>
         <translation>sctime </translation>
     </message>
     <message>
-        <location filename="sctime.cpp" line="230"/>
+        <location filename="sctime.cpp" line="282"/>
         <source>directory</source>
         <translation>Verzeichnis</translation>
     </message>
     <message>
-        <location filename="sctime.cpp" line="232"/>
-        <location filename="sctime.cpp" line="234"/>
-        <location filename="sctime.cpp" line="236"/>
-        <location filename="sctime.cpp" line="238"/>
-        <location filename="sctime.cpp" line="242"/>
+        <location filename="sctime.cpp" line="284"/>
+        <location filename="sctime.cpp" line="286"/>
+        <location filename="sctime.cpp" line="288"/>
+        <location filename="sctime.cpp" line="290"/>
+        <location filename="sctime.cpp" line="294"/>
         <source>file</source>
         <translation>Datei</translation>
     </message>
     <message>
-        <location filename="sctime.cpp" line="240"/>
+        <location filename="sctime.cpp" line="292"/>
         <source>source</source>
         <translation>Quelle</translation>
     </message>
     <message>
-        <location filename="sctime.cpp" line="244"/>
+        <location filename="sctime.cpp" line="296"/>
         <source>link</source>
         <translation>Link</translation>
     </message>
     <message>
-        <location filename="sctime.cpp" line="269"/>
+        <location filename="sctime.cpp" line="321"/>
         <source>sctime: Configuration problem</source>
         <oldsource>sctime: configuration problem</oldsource>
         <translation>sctime: Konfigurationsproblem</translation>
     </message>
     <message>
-        <location filename="sctime.cpp" line="270"/>
+        <location filename="sctime.cpp" line="322"/>
         <source>Cannot access configration directory %1.</source>
         <oldsource>Cannot access conigration directory %1.</oldsource>
         <translation>Kann nicht auf %1 zugreifen.</translation>
     </message>
     <message>
-        <location filename="sctime.cpp" line="307"/>
+        <location filename="sctime.cpp" line="359"/>
         <source>sctime: Cannot start</source>
         <oldsource>sctime: cannot start</oldsource>
         <translation>sctime: kann nicht starten</translation>
     </message>
     <message>
-        <location filename="sctime.cpp" line="312"/>
+        <location filename="sctime.cpp" line="364"/>
         <source>Unclean state</source>
         <translation>Unklarer Zustand</translation>
     </message>
     <message>
-        <location filename="sctime.cpp" line="312"/>
+        <location filename="sctime.cpp" line="364"/>
         <source>It looks like the last instance of sctime might have crashed, probably at %1. Please check if the recorded times of that date are correct.</source>
         <translation>Die letzte Instanz von sctime scheint abgestürzt zu sein (wahrscheinlich um %1). Bitte überprüfen Sie die aufgezeichneten Zeiten dieses Datums.</translation>
     </message>
@@ -1287,23 +1287,23 @@ Beachten Sie bittte die Hilfefunktion für weitere Informationen (F1)!</translat
         <translation type="vanished">%1 : %2</translation>
     </message>
     <message>
-        <location filename="timemainwindow.cpp" line="2940"/>
+        <location filename="timemainwindow.cpp" line="2957"/>
         <source>sctime: reading configuration file</source>
         <translation>sctime: Konfigurationsdatei lesen</translation>
     </message>
     <message>
-        <location filename="timemainwindow.cpp" line="2941"/>
-        <location filename="xmlreader.cpp" line="295"/>
+        <location filename="timemainwindow.cpp" line="2958"/>
+        <location filename="xmlreader.cpp" line="297"/>
         <source>error in %1, line %2, column %3: %4.</source>
         <translation>Fehler in %1, Zeile %2, Spalte %3: %4.</translation>
     </message>
     <message>
-        <location filename="timemainwindow.cpp" line="3364"/>
+        <location filename="timemainwindow.cpp" line="3391"/>
         <source>sctime: going permanently offline</source>
         <translation>sctime: schalte auf dauerhaft offline</translation>
     </message>
     <message>
-        <location filename="timemainwindow.cpp" line="3365"/>
+        <location filename="timemainwindow.cpp" line="3392"/>
         <source>Do you really want to go permanently offline? Your data will not be synced to the cloud while you are permanently offline.</source>
         <translation>Möchtest Du wirklich dauerhaft offline gehen? Deine Daten werden nicht in die Cloud gesynct während Du dauerhaft offline bist.</translation>
     </message>
@@ -1399,7 +1399,7 @@ Beachten Sie bittte die Hilfefunktion für weitere Informationen (F1)!</translat
         <translation>-- Start --</translation>
     </message>
     <message>
-        <location filename="timemainwindow.cpp" line="729"/>
+        <location filename="timemainwindow.cpp" line="746"/>
         <source>sctime: accounting stopped</source>
         <translation>sctime: Zeiterfassung gestoppt</translation>
     </message>
@@ -1458,15 +1458,15 @@ Hinweis: Diese Warnung wird auch ausgelöst, wenn Du seit dem Arbeitsende gester
         <translation>sctime: lösche Daten</translation>
     </message>
     <message>
-        <location filename="deletesettingsdialog.cpp" line="191"/>
-        <location filename="deletesettingsdialog.cpp" line="251"/>
+        <location filename="deletesettingsdialog.cpp" line="190"/>
+        <location filename="deletesettingsdialog.cpp" line="250"/>
         <source>sctime: error on deleting file on server</source>
         <translation>sctime: Fehler beim löschen von Server-Datei</translation>
     </message>
     <message>
-        <location filename="deletesettingsdialog.cpp" line="213"/>
+        <location filename="deletesettingsdialog.cpp" line="212"/>
         <source>sctime: error on listing settings on server</source>
-        <translation type="unfinished"></translation>
+        <translation>sctime: Fehler beim auflisten der Einstellungen auf dem Server</translation>
     </message>
 </context>
 <context>
@@ -1602,7 +1602,7 @@ Hinweis: Diese Warnung wird auch ausgelöst, wenn Du seit dem Arbeitsende gester
     <message>
         <location filename="timemainwindow.cpp" line="284"/>
         <source>&amp;Update...</source>
-        <translation type="unfinished"></translation>
+        <translation>&amp;Update...</translation>
     </message>
     <message>
         <location filename="timemainwindow.cpp" line="328"/>
@@ -1803,7 +1803,7 @@ Hinweis: Diese Warnung wird auch ausgelöst, wenn Du seit dem Arbeitsende gester
         <translation>Zeit verringern</translation>
     </message>
     <message>
-        <location filename="timemainwindow.cpp" line="556"/>
+        <location filename="timemainwindow.cpp" line="573"/>
         <source>Minimal decrease time</source>
         <translation>Zeit minimal veringern</translation>
     </message>
@@ -1872,68 +1872,83 @@ Hinweis: Diese Warnung wird auch ausgelöst, wenn Du seit dem Arbeitsende gester
         <translation>Feiertagsmodus aktivieren</translation>
     </message>
     <message>
-        <location filename="timemainwindow.cpp" line="634"/>
+        <location filename="timemainwindow.cpp" line="540"/>
+        <source>sctime is already running in another tab or window of this browser. Please switch to that one. Use Restart to try again.</source>
+        <translation>sctime läuft bereits in einem anderen Tab oder Fenster dieses Browsers. Bitte wechsle dorthin. Verwende Restart um es erneut zu versuchen.</translation>
+    </message>
+    <message>
+        <location filename="timemainwindow.cpp" line="546"/>
+        <source>sctime: local storage</source>
+        <translation>sctime: lokaler Speicher</translation>
+    </message>
+    <message>
+        <location filename="timemainwindow.cpp" line="547"/>
+        <source>The browser&apos;s local storage could not be loaded. Locally saved data and settings are not available, and conflicts with the server may occur. Private browsing mode or restrictive browser settings are a common cause.</source>
+        <translation>Der lokale Speicher des Browsers konnte nicht geladen werden. Lokale Daten und Einstellungen sind nicht verfügbar, und es können Konflikte mit dem Server auftreten. Eine typische Ursache ist der Ingocnito Modus des Browsers oder sehr restriktive Browsereinstellungen.</translation>
+    </message>
+    <message>
+        <location filename="timemainwindow.cpp" line="651"/>
         <source>cannot start ipc server</source>
         <translation>Kann IPC-Server nicht starten</translation>
     </message>
     <message>
-        <location filename="timemainwindow.cpp" line="730"/>
+        <location filename="timemainwindow.cpp" line="747"/>
         <source>The last active account was %1/%2. It seems to have been closed or renamed. Please activate a new account to start time accounting!</source>
         <translation>Ihr zuletzt aktives Konto war %1/%2. Wahrscheinlich wurde es geschlossen oder umbenannt. Bitte wählen Sie nun ein neues Konto aus, damit die Zeiterfassung beginnt!</translation>
     </message>
     <message>
-        <location filename="timemainwindow.cpp" line="759"/>
+        <location filename="timemainwindow.cpp" line="776"/>
         <source>Power Buttons</source>
         <translation>Power Buttons</translation>
     </message>
     <message>
-        <location filename="timemainwindow.cpp" line="806"/>
+        <location filename="timemainwindow.cpp" line="823"/>
         <source>suspend</source>
         <translation>Anhalten</translation>
     </message>
     <message>
-        <location filename="timemainwindow.cpp" line="817"/>
+        <location filename="timemainwindow.cpp" line="834"/>
         <source>resume</source>
         <translation>Fortsetzen</translation>
     </message>
     <message>
-        <location filename="timemainwindow.cpp" line="819"/>
+        <location filename="timemainwindow.cpp" line="836"/>
         <source>resume %2; suspend was %1</source>
         <translation>Fortsetzen %2; Angehalten bei %1</translation>
     </message>
     <message>
-        <location filename="timemainwindow.cpp" line="825"/>
-        <location filename="timemainwindow.cpp" line="833"/>
+        <location filename="timemainwindow.cpp" line="842"/>
+        <location filename="timemainwindow.cpp" line="850"/>
         <source>sctime: resume</source>
         <translation>sctime: fortsetzen</translation>
     </message>
     <message>
-        <location filename="timemainwindow.cpp" line="826"/>
+        <location filename="timemainwindow.cpp" line="843"/>
         <source>The machine was suspended from %1 until %2. Please check and adjust accounted time if necessary!</source>
         <translation>Der Rechner war von %1 bis %2 angehalten. Bitte die Arbeitszeiten gegebenenfalls überarbeiten!</translation>
     </message>
     <message>
-        <location filename="timemainwindow.cpp" line="834"/>
+        <location filename="timemainwindow.cpp" line="851"/>
         <source>The machine was suspended from %1 until %2. Should this time be added to the active account?</source>
         <translation>Der Rechner war von %1 bis %2 angehalten. Soll diese Zeit auf dem aktiven Konto gutgeschrieben werden?</translation>
     </message>
     <message>
-        <location filename="timemainwindow.cpp" line="883"/>
+        <location filename="timemainwindow.cpp" line="900"/>
         <source>Drift of %1s auto-corrected</source>
         <translation>Abweichung von %1s autokorrigiert</translation>
     </message>
     <message>
-        <location filename="timemainwindow.cpp" line="886"/>
+        <location filename="timemainwindow.cpp" line="903"/>
         <source>Drift is %2s (%1)</source>
         <translation>Drift ist %2s (%1)</translation>
     </message>
     <message>
-        <location filename="timemainwindow.cpp" line="898"/>
+        <location filename="timemainwindow.cpp" line="915"/>
         <source>sctime: Programm was frozen</source>
         <translation>sctime: Programm war stehen geblieben</translation>
     </message>
     <message>
-        <location filename="timemainwindow.cpp" line="899"/>
+        <location filename="timemainwindow.cpp" line="916"/>
         <source>The program (or whole system) seems to have hung for %1min or system time was changed.
 Should the time difference be added to the active account?
 (current system time: %2)</source>
@@ -1942,87 +1957,87 @@ Soll die entstandene Differenz auf das aktive Unterkonto gutschrieben werden?
 (Aktuelle Systemzeit: %2)</translation>
     </message>
     <message>
-        <location filename="timemainwindow.cpp" line="904"/>
+        <location filename="timemainwindow.cpp" line="921"/>
         <source>sctime: system time set back</source>
         <translation>sctime: Systemzeit zurückgestellt</translation>
     </message>
     <message>
-        <location filename="timemainwindow.cpp" line="905"/>
+        <location filename="timemainwindow.cpp" line="922"/>
         <source>The system&apos;s time has been set back by %1min to %2.Should this time be subtracted from the active account?
 </source>
         <translation>Die Systemzeit wurde um %1min auf %2 zurückgestellt. Soll die Arbeitszeit auf dem aktiven Unterkonto um diesen Betrag verringert werden?</translation>
     </message>
     <message>
-        <location filename="timemainwindow.cpp" line="955"/>
+        <location filename="timemainwindow.cpp" line="972"/>
         <source>Minute-signal %1s arrived late (%2)</source>
         <translation>Minuten-Signal %1s verspätet (%2)</translation>
     </message>
     <message>
-        <location filename="timemainwindow.cpp" line="1146"/>
-        <location filename="timemainwindow.cpp" line="1523"/>
-        <location filename="timemainwindow.cpp" line="2473"/>
+        <location filename="timemainwindow.cpp" line="1163"/>
+        <location filename="timemainwindow.cpp" line="1540"/>
+        <location filename="timemainwindow.cpp" line="2490"/>
         <source>Warning</source>
         <translation>Warnung</translation>
     </message>
     <message>
-        <location filename="timemainwindow.cpp" line="1253"/>
+        <location filename="timemainwindow.cpp" line="1270"/>
         <source>saveWithTimeout: locked, skipping save: %1</source>
         <translation>saveWithTimeout: gelocked, überspringe speichern: %1</translation>
     </message>
     <message>
-        <location filename="timemainwindow.cpp" line="2259"/>
+        <location filename="timemainwindow.cpp" line="2276"/>
         <source>Intro</source>
-        <translation type="unfinished"></translation>
+        <translation>Intro</translation>
     </message>
     <message>
-        <location filename="timemainwindow.cpp" line="2268"/>
+        <location filename="timemainwindow.cpp" line="2285"/>
         <source>Details</source>
-        <translation type="unfinished"></translation>
+        <translation>Details</translation>
     </message>
     <message>
-        <location filename="timemainwindow.cpp" line="2286"/>
+        <location filename="timemainwindow.cpp" line="2303"/>
         <source>Opening help</source>
-        <translation type="unfinished"></translation>
+        <translation>Öffne Hilfe</translation>
     </message>
     <message>
-        <location filename="timemainwindow.cpp" line="2287"/>
+        <location filename="timemainwindow.cpp" line="2304"/>
         <source>Opened URL in browser automatically. If that did not work, you can try to open it manually:
 
 %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Die URL wurde im Browser automatisch geöffnet. Falls das nicht geklappt hat, kannst Du versuchen sie manuell zu öffnen.</translation>
     </message>
     <message>
-        <location filename="timemainwindow.cpp" line="2306"/>
+        <location filename="timemainwindow.cpp" line="2323"/>
         <source>&lt;h1&gt;&lt;img src=&apos;:/scLogo_15Farben&apos; /&gt;sctime&lt;/h1&gt;&lt;table&gt;&lt;tr&gt;&lt;td&gt;Version:&lt;/td&gt;&lt;td&gt;%1&lt;/td&gt;&lt;/tr&gt;%4&lt;tr&gt;&lt;td&gt;Qt-Version:&lt;/td&gt;&lt;td&gt;%2 (development)&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;/td&gt;&lt;td&gt;%3 (runtime)&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Developers:&lt;/td&gt;&lt;td&gt;Johannes Abt, Alexander Wuetz, Florian Schmitt&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Patches:&lt;/td&gt;&lt;td&gt;Marcus Camen&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Mac:&lt;/td&gt;&lt;td&gt;Michael Weiser&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;New icons:&lt;/td&gt;&lt;td&gt;Mayra Delgado&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;RT:&lt;/td&gt;&lt;td&gt;&lt;a href=&apos;mailto:zeittools-rt@science-computing.de&apos;&gt;zeittools-rt@science-computing.de&lt;/a&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Project page:&lt;/td&gt;&lt;td&gt;&lt;a href=&apos;http://github.com/scVENUS/sctime/&apos;&gt;http://github.com/scVENUS/sctime/&lt;/a&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;This program is licensed under the GNU Public License v3.&lt;/p&gt;</source>
         <translation></translation>
     </message>
     <message>
-        <location filename="timemainwindow.cpp" line="2819"/>
+        <location filename="timemainwindow.cpp" line="2836"/>
         <source>permanently offline</source>
         <translation>dauerhaft offline</translation>
     </message>
     <message>
-        <location filename="timemainwindow.cpp" line="2822"/>
+        <location filename="timemainwindow.cpp" line="2839"/>
         <source>offline</source>
         <translation>offline</translation>
     </message>
     <message>
-        <location filename="timemainwindow.cpp" line="2824"/>
+        <location filename="timemainwindow.cpp" line="2841"/>
         <source>online</source>
         <translation>online</translation>
     </message>
     <message>
-        <location filename="timemainwindow.cpp" line="2847"/>
+        <location filename="timemainwindow.cpp" line="2864"/>
         <source>sctime: invalid session</source>
         <translation>sctime: ungültige Session</translation>
     </message>
     <message>
-        <location filename="timemainwindow.cpp" line="2848"/>
+        <location filename="timemainwindow.cpp" line="2865"/>
         <source>Your session seems to be invalid. Press OK to open a new window to refresh it. Please provide your credentials there if your browser asks for them. Alternativly you can go permanently offline.</source>
         <translation>Deine Session scheint ungültig zu sein. Bitte drücke OK, um ein neues Fenster zu öffnen in dem sie erneuert werden kann. Bitte gib dort Deine Login-Daten an, falls der Browser sie benötigt. Alternativ kannst Du auch dauerhaft offline gehen.</translation>
     </message>
     <message>
-        <location filename="timemainwindow.cpp" line="2850"/>
+        <location filename="timemainwindow.cpp" line="2867"/>
         <source>Go Offline</source>
         <translation>Gehe Offline</translation>
     </message>
@@ -2031,26 +2046,31 @@ Soll die entstandene Differenz auf das aktive Unterkonto gutschrieben werden?
         <translation type="vanished">Deine Session scheint ungültig zu sein. Bitte bestätige, um ein neues Fenster zu öffnen in dem sie erneuert werden kann. Bitte gib dort Deine Login-Daten an, falls der Browser sie benötigt.</translation>
     </message>
     <message>
-        <location filename="timemainwindow.cpp" line="2873"/>
+        <location filename="timemainwindow.cpp" line="2890"/>
         <source>Refresh Session</source>
         <translation>Session erneuern</translation>
     </message>
     <message>
-        <location filename="timemainwindow.cpp" line="2920"/>
-        <location filename="timemainwindow.cpp" line="3011"/>
-        <location filename="timemainwindow.cpp" line="3130"/>
+        <location filename="timemainwindow.cpp" line="2937"/>
+        <location filename="timemainwindow.cpp" line="3038"/>
+        <location filename="timemainwindow.cpp" line="3157"/>
         <source>sctime: unresolvable conflict</source>
         <translation>sctime: unlösbarer Konflikt</translation>
     </message>
     <message>
-        <location filename="timemainwindow.cpp" line="2921"/>
-        <location filename="timemainwindow.cpp" line="3012"/>
-        <location filename="timemainwindow.cpp" line="3131"/>
+        <location filename="timemainwindow.cpp" line="2938"/>
+        <location filename="timemainwindow.cpp" line="3039"/>
+        <location filename="timemainwindow.cpp" line="3158"/>
         <source>There seems to be a conflict with another session that could not be resolved. Please check your entries.</source>
         <translation>Es scheint ein Konflikt mit einer anderen Session zu bestehen, der nicht aufgelöst werden konnte, Bitte prüfe Deine Zeiteinträge.</translation>
     </message>
     <message>
-        <location filename="timemainwindow.cpp" line="3298"/>
+        <location filename="timemainwindow.cpp" line="2972"/>
+        <source>ignoring conflict with own earlier session for %1</source>
+        <translation>ignoriere Konflikt mit eigener früherer Session für %1</translation>
+    </message>
+    <message>
+        <location filename="timemainwindow.cpp" line="3325"/>
         <source>There were some conflicts during sync. Please check and save the data for the following dates:
 
   %1</source>
@@ -2059,12 +2079,12 @@ Soll die entstandene Differenz auf das aktive Unterkonto gutschrieben werden?
   %1</translation>
     </message>
     <message>
-        <location filename="timemainwindow.cpp" line="3304"/>
+        <location filename="timemainwindow.cpp" line="3331"/>
         <source>sctime: Conflicts during sync</source>
         <translation>sctime: Konflikte während der Synchronisation</translation>
     </message>
     <message>
-        <location filename="timemainwindow.cpp" line="3315"/>
+        <location filename="timemainwindow.cpp" line="3342"/>
         <source>Sync finished successfully</source>
         <translation>Synchronisation erfolgreich abgeschlossen</translation>
     </message>
@@ -2081,89 +2101,89 @@ Soll die entstandene Differenz auf das aktive Unterkonto gutschrieben werden?
         <translation type="vanished">Warnung: die gesetzlich zulässige Arbeitszeit wurde überschritten.</translation>
     </message>
     <message>
-        <location filename="timemainwindow.cpp" line="1338"/>
+        <location filename="timemainwindow.cpp" line="1355"/>
         <source>An error occured when saving data. Please check permissions and connectivity of your target directory. If this error persists and you close sctime, you will loose all changes since the last successful save (an automatic save should occur every 5 minutes).</source>
         <translation>Ein Fehler trat beim Speichern auf. Bitte überprüfen sie Berechtigungen und Verbindung zum Zielverzeichnis. Wenn dieser Fehler weiter besteht und Sie sctime beenden, gehen alle Änderungen seit der letzten erfolgreichen Speicherung verloren (ein automatisches Speichern findet alle 5 Minuten statt).</translation>
     </message>
     <message>
-        <location filename="timemainwindow.cpp" line="1342"/>
+        <location filename="timemainwindow.cpp" line="1359"/>
         <source>An error occured when saving data.</source>
         <translation>Ein Fehler trat beim speichern von Daten auf.</translation>
     </message>
     <message>
-        <location filename="timemainwindow.cpp" line="1369"/>
+        <location filename="timemainwindow.cpp" line="1386"/>
         <source>Unclear state of Lockfile. Please check that there is no other instance of sctime running and that you have access to the sctime config directory. Otherwise loss of data may occur.</source>
         <oldsource>Unclear state of Logfile. Please check that there is no other instance of sctime running and that you have access to the sctime config directory. Otherwise loss of data may occur.</oldsource>
         <translation>Uneindeutiger Zustand des Lockfiles. Bitte prüfen Sie dass keine anderen Instanzen von sctime gestartet sind, und dass das sctime-Konfigurationsverzeichnis erreichbar ist. Andernfalls kann Datenverlust auftreten.</translation>
     </message>
     <message>
-        <location filename="timemainwindow.cpp" line="1373"/>
+        <location filename="timemainwindow.cpp" line="1390"/>
         <source>Unkown state of lockfile.</source>
         <oldsource>Unkown state of logfile.</oldsource>
         <translation>Unklarer Zustand des Lockfiles.</translation>
     </message>
     <message>
-        <location filename="timemainwindow.cpp" line="1558"/>
+        <location filename="timemainwindow.cpp" line="1575"/>
         <source>Could not switch day due to problems with saving. ATTENTION: that also means that the clock might be running on the wrong day. Please fix the problem with saving and switch manually to the current date afterwards.</source>
         <translation>Konnte den Tag nicht ändern, da ein Fehler beim Speichern auftrat. ACHTUNG: das kann bedeuten, dass die Uhr für den falschen Tag läuft. Bitte beheben Sie das Speicherproblem und wechseln Sie danach manuell auf das heutige Datum.</translation>
     </message>
     <message>
-        <location filename="timemainwindow.cpp" line="1631"/>
+        <location filename="timemainwindow.cpp" line="1648"/>
         <source>Visible day set to: </source>
         <translation>Der sichtbare tag wurde gesetzt auf: </translation>
     </message>
     <message>
-        <location filename="timemainwindow.cpp" line="1635"/>
+        <location filename="timemainwindow.cpp" line="1652"/>
         <source>Today is now: </source>
         <translation>Heute ist jetzt: </translation>
     </message>
     <message>
-        <location filename="timemainwindow.cpp" line="1672"/>
+        <location filename="timemainwindow.cpp" line="1689"/>
         <source>Commiting account list...</source>
         <translation>Aktualisiere Kontenliste...</translation>
     </message>
     <message>
-        <location filename="timemainwindow.cpp" line="1744"/>
+        <location filename="timemainwindow.cpp" line="1761"/>
         <source>Remove from personal accounts</source>
         <translation>Aus persönlichen Konten entfernen</translation>
     </message>
     <message>
-        <location filename="timemainwindow.cpp" line="1745"/>
+        <location filename="timemainwindow.cpp" line="1762"/>
         <source>Do you really want to remove this item from your personal accounts?</source>
         <translation>Möchten Sie das gewählte Element wirklich aus Ihren persönlichen Konten entfernen?</translation>
     </message>
     <message>
-        <location filename="timemainwindow.cpp" line="1846"/>
+        <location filename="timemainwindow.cpp" line="1863"/>
         <source>Do you also want to move the begin of the current working intervall by %1 minutes?</source>
         <translation>Möchtest Du auch den Start des aktuellen Arbeitsintervalls um %1 Minuten vorverschieben?</translation>
     </message>
     <message>
-        <location filename="timemainwindow.cpp" line="1850"/>
+        <location filename="timemainwindow.cpp" line="1867"/>
         <source>Do you also want to add a pause of %1 minutes at the end of the current working interval?</source>
         <translation>Möchtest Du auch eine Pause von %1 Minuten zum Ende des aktuellen Arbeitsintervalls einfügen?</translation>
     </message>
     <message>
-        <location filename="timemainwindow.cpp" line="1854"/>
+        <location filename="timemainwindow.cpp" line="1871"/>
         <source>Also adapt punch clock?</source>
         <translation>Anwesenheitszeiten ebenfalls anpassen?</translation>
     </message>
     <message>
-        <location filename="timemainwindow.cpp" line="1946"/>
+        <location filename="timemainwindow.cpp" line="1963"/>
         <source>Account menu</source>
         <translation>Kontomenü</translation>
     </message>
     <message>
-        <location filename="timemainwindow.cpp" line="2170"/>
+        <location filename="timemainwindow.cpp" line="2187"/>
         <source>Please specify only one entry for accounts of type &quot;%1&quot;!</source>
         <translation>Bitte nur einen Eintrag für Konten des Typs „%1”!</translation>
     </message>
     <message>
-        <location filename="timemainwindow.cpp" line="2529"/>
+        <location filename="timemainwindow.cpp" line="2546"/>
         <source>sctime: Additional Information about Licensing</source>
         <translation>sctime: Weitere Lizenz Information</translation>
     </message>
     <message>
-        <location filename="timemainwindow.cpp" line="2529"/>
+        <location filename="timemainwindow.cpp" line="2546"/>
         <source>sctime licensing</source>
         <translation>sctime Lizenz</translation>
     </message>
@@ -2176,66 +2196,66 @@ Soll die entstandene Differenz auf das aktive Unterkonto gutschrieben werden?
         <translation type="vanished">Es gibt einen anderen Zeiteintrag mit dem gleichen Kommentar und den korrekten Sonderzeitmarkierungen. Soll zu diesem Zeiteintrag gewechselt werden? Andernfalls wird ein neuer Zeiteintrag erzeugt.</translation>
     </message>
     <message>
-        <location filename="timemainwindow.cpp" line="2581"/>
-        <location filename="timemainwindow.cpp" line="2596"/>
+        <location filename="timemainwindow.cpp" line="2598"/>
+        <location filename="timemainwindow.cpp" line="2613"/>
         <source>Unregulated OT</source>
         <translation>Sonstige MA</translation>
     </message>
     <message>
-        <location filename="timemainwindow.cpp" line="2583"/>
-        <location filename="timemainwindow.cpp" line="2594"/>
+        <location filename="timemainwindow.cpp" line="2600"/>
+        <location filename="timemainwindow.cpp" line="2611"/>
         <source>Regulated OT</source>
         <translation>Regulierte MA</translation>
     </message>
     <message>
-        <location filename="timemainwindow.cpp" line="2604"/>
+        <location filename="timemainwindow.cpp" line="2621"/>
         <source>Holiday</source>
         <translation>Feiertag</translation>
     </message>
     <message>
-        <location filename="timemainwindow.cpp" line="2612"/>
+        <location filename="timemainwindow.cpp" line="2629"/>
         <source>Night</source>
         <translation>Nacht</translation>
     </message>
     <message>
-        <location filename="timemainwindow.cpp" line="2635"/>
+        <location filename="timemainwindow.cpp" line="2652"/>
         <source>sctime: switch nightmode on?</source>
         <translation>sctime: Nachtmodus einschalten?</translation>
     </message>
     <message>
-        <location filename="timemainwindow.cpp" line="2636"/>
+        <location filename="timemainwindow.cpp" line="2653"/>
         <source>It is %1. Should I switch to night mode, so you get special remuneration for working late? Please also check your companies regulations before enabling nightmode.</source>
         <oldsource>It is late. Should I switch to night mode, so you get special remuneration for working late? Please also check your companies regulations before enabling nightmode</oldsource>
         <translation>Es ist %1. Soll ich den Nachtmodus einschalten, und damit Vergütung für Sonderzeit beantragen? Bitte prüfen Sie auch die gültigen Regelungen des Unternehmens, bevor Sie den Nachtmodus aktiveren.</translation>
     </message>
     <message>
-        <location filename="timemainwindow.cpp" line="2642"/>
+        <location filename="timemainwindow.cpp" line="2659"/>
         <source>sctime: switch nightmode off?</source>
         <translation>sctime: Nachtmodus ausschalten?</translation>
     </message>
     <message>
-        <location filename="timemainwindow.cpp" line="2643"/>
+        <location filename="timemainwindow.cpp" line="2660"/>
         <source>It is %1. Should I switch night mode off? Otherwise you apply for further special remuneration. Please also check your companies regulations when keeping nightmode enabled.</source>
         <oldsource>Night has passed. Should I switch night mode off? Otherwise you apply for further special remuneration. Please also check your companies regulations when keeping nightmode enabled.</oldsource>
         <translation>Es ist %1. Soll der Nachtmodus abgeschaltet werden? Andernfalls wird weiterhin Vergütung für Sonderzeit beantragt. Bitte prüfen Sie auch die gültigen Regelungen des Unternehmens, wenn Sie den Nachtmodus aktiv lassen.</translation>
     </message>
     <message>
-        <location filename="timemainwindow.cpp" line="2669"/>
+        <location filename="timemainwindow.cpp" line="2686"/>
         <source>sctime: move worked time to new entry</source>
         <translation>sctime: geleistete Zeit zu neuem Eintrag verschieben</translation>
     </message>
     <message>
-        <location filename="timemainwindow.cpp" line="2670"/>
+        <location filename="timemainwindow.cpp" line="2687"/>
         <source>Should %1 minutes be moved to the new selected entry?</source>
         <translation>Sollen %1 Minuten zum neu ausgewählten Zeitrag verschoben werden?</translation>
     </message>
     <message>
-        <location filename="timemainwindow.cpp" line="2703"/>
+        <location filename="timemainwindow.cpp" line="2720"/>
         <source>sctime: could not move worked time to new entry</source>
         <translation>sctime: kann geleistete Zeit nicht zu neuem Eintrag verschieben</translation>
     </message>
     <message>
-        <location filename="timemainwindow.cpp" line="2704"/>
+        <location filename="timemainwindow.cpp" line="2721"/>
         <source>A date change has occurrred - therefore %1 minutes of work time won&apos;t be moved automatically to the new entry. Please check your entries manually.</source>
         <translation>Ein Datumswechsel ist aufgetreten - deshalb können die %1 Minuten an geleisteter Zeit nicht automatisch auf den neuen Zeiteintrag verschoben werden. Bitte korrigieren Sie Ihre Zeiteinträge manuell.</translation>
     </message>
@@ -2244,17 +2264,17 @@ Soll die entstandene Differenz auf das aktive Unterkonto gutschrieben werden?
         <translation type="obsolete">: wird ignoriert (%1)</translation>
     </message>
     <message>
-        <location filename="timemainwindow.cpp" line="1162"/>
+        <location filename="timemainwindow.cpp" line="1179"/>
         <source>%1: Accounting stopped (%2, +%3s)</source>
         <translation>%1: Erfassung angehalten (%2, +%3s)</translation>
     </message>
     <message>
-        <location filename="timemainwindow.cpp" line="1173"/>
+        <location filename="timemainwindow.cpp" line="1190"/>
         <source>Pause</source>
         <translation>Pause</translation>
     </message>
     <message>
-        <location filename="timemainwindow.cpp" line="1175"/>
+        <location filename="timemainwindow.cpp" line="1192"/>
         <source>ERROR: seconds since tick: %1</source>
         <translation>Fehler: Sekunden seit Tick: %1</translation>
     </message>
@@ -2267,22 +2287,22 @@ Soll die entstandene Differenz auf das aktive Unterkonto gutschrieben werden?
         <translation type="vanished">Die Zeiterfassung wurde um %1 Uhr angehalten. Ende der Pause mit OK.</translation>
     </message>
     <message>
-        <location filename="timemainwindow.cpp" line="1214"/>
+        <location filename="timemainwindow.cpp" line="1231"/>
         <source>End of break: </source>
         <translation>Ende der Pause: </translation>
     </message>
     <message>
-        <location filename="timemainwindow.cpp" line="1357"/>
+        <location filename="timemainwindow.cpp" line="1374"/>
         <source>The program will quit in a few seconds without saving.</source>
         <translation>Das Programm beendet sich in wenigen Sekunden ohne zu speichern.</translation>
     </message>
     <message>
-        <location filename="timemainwindow.cpp" line="1360"/>
+        <location filename="timemainwindow.cpp" line="1377"/>
         <source>The program will now quit without saving.</source>
         <translation>Das Programm beendet sich ohne zu speichern.</translation>
     </message>
     <message>
-        <location filename="timemainwindow.cpp" line="1523"/>
+        <location filename="timemainwindow.cpp" line="1540"/>
         <source>Cannot delete active entry</source>
         <translation>Kann aktiven Eintrag nicht löschen</translation>
     </message>
@@ -2291,22 +2311,22 @@ Soll die entstandene Differenz auf das aktive Unterkonto gutschrieben werden?
         <translation type="vanished">Tag gesetzt auf: </translation>
     </message>
     <message>
-        <location filename="timemainwindow.cpp" line="1642"/>
+        <location filename="timemainwindow.cpp" line="1659"/>
         <source> -- This day has already been checked in!</source>
         <translation> -- Dieser Tag ist bereits eingecheckt!</translation>
     </message>
     <message>
-        <location filename="timemainwindow.cpp" line="1664"/>
+        <location filename="timemainwindow.cpp" line="1681"/>
         <source>Reading account list...</source>
         <translation>Kontenliste laden...</translation>
     </message>
     <message>
-        <location filename="timemainwindow.cpp" line="1689"/>
+        <location filename="timemainwindow.cpp" line="1706"/>
         <source>Account list successfully read.</source>
         <translation>Kontenliste geladen.</translation>
     </message>
     <message>
-        <location filename="timemainwindow.cpp" line="1829"/>
+        <location filename="timemainwindow.cpp" line="1846"/>
         <source>sctime - </source>
         <translation>sctime - </translation>
     </message>
@@ -2319,7 +2339,7 @@ Soll die entstandene Differenz auf das aktive Unterkonto gutschrieben werden?
         <translation type="vanished">OK</translation>
     </message>
     <message>
-        <location filename="timemainwindow.cpp" line="2249"/>
+        <location filename="timemainwindow.cpp" line="2266"/>
         <source>sctime: Help</source>
         <translation>sctime: Hilfe</translation>
     </message>
@@ -2328,12 +2348,12 @@ Soll die entstandene Differenz auf das aktive Unterkonto gutschrieben werden?
         <translation type="vanished">sctime help</translation>
     </message>
     <message>
-        <location filename="timemainwindow.cpp" line="2300"/>
+        <location filename="timemainwindow.cpp" line="2317"/>
         <source>About sctime</source>
         <translation>Über sctime</translation>
     </message>
     <message>
-        <location filename="timemainwindow.cpp" line="2300"/>
+        <location filename="timemainwindow.cpp" line="2317"/>
         <source>sctime about</source>
         <translation>sctime about</translation>
     </message>
@@ -2343,24 +2363,24 @@ Soll die entstandene Differenz auf das aktive Unterkonto gutschrieben werden?
         <translation type="obsolete">&lt;h1&gt;&lt;img src=&apos;:/scLogo_15Farben&apos; /&gt;sctime&lt;/h1&gt;&lt;table&gt;&lt;tr&gt;&lt;td&gt;Version:&lt;/td&gt;&lt;td&gt;%1&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Qt-Version:&lt;/td&gt;&lt;td&gt;%2 (Entwicklung)&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;/td&gt;&lt;td&gt;%3 (Laufzeit)&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Entwickler:&lt;/td&gt;&lt;td&gt;Johannes Abt, Alexander Wütz, Florian Schmitt&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Patches:&lt;/td&gt;&lt;td&gt;Marcus Camen&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Mac:&lt;/td&gt;&lt;td&gt;Michael Weiser&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Neue Icons:&lt;/td&gt;&lt;td&gt;Mayra Delgado&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Projektseite:&lt;/td&gt;&lt;td&gt;&lt;a href=&apos;http://sourceforge.net/projects/sctime/&apos;&gt;http://sourceforge.net/projects/sctime/&lt;/a&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;Dieses Programm ist unter der GNU Public License v2 lizenziert.&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="timemainwindow.cpp" line="2323"/>
+        <location filename="timemainwindow.cpp" line="2340"/>
         <source>sctime: Messages</source>
         <translation>sctime: Meldungen</translation>
     </message>
     <message>
-        <location filename="timemainwindow.cpp" line="2323"/>
+        <location filename="timemainwindow.cpp" line="2340"/>
         <source>sctime message log</source>
         <translation>sctime message log</translation>
     </message>
     <message>
-        <location filename="timemainwindow.cpp" line="2339"/>
-        <location filename="timemainwindow.cpp" line="2365"/>
+        <location filename="timemainwindow.cpp" line="2356"/>
+        <location filename="timemainwindow.cpp" line="2382"/>
         <source>sctime: On-call times</source>
         <translation>sctime: Bereitschaftszeiten</translation>
     </message>
     <message>
-        <location filename="timemainwindow.cpp" line="2339"/>
-        <location filename="timemainwindow.cpp" line="2365"/>
+        <location filename="timemainwindow.cpp" line="2356"/>
+        <location filename="timemainwindow.cpp" line="2382"/>
         <source>subaccount not found!</source>
         <translation>Unterkonto nicht gefunden!</translation>
     </message>
@@ -2377,7 +2397,7 @@ Soll die entstandene Differenz auf das aktive Unterkonto gutschrieben werden?
         <translation type="vanished">Bitte wählen Sie die geleisteten Bereitschaften für dieses Unterkonto aus.</translation>
     </message>
     <message>
-        <location filename="timemainwindow.cpp" line="2474"/>
+        <location filename="timemainwindow.cpp" line="2491"/>
         <source>Warning: The entered comment contains a character that is not part of ISO-8859-1 and might not render correctly on some platforms. This may cause problems with custom reporting scripts.</source>
         <translation>Warnung: In dem von Ihnen eingegebenen Kommentar kommt ein Zeichen vor, das mit ISO-8859-1 und somit auf manchen Plattformen nicht darstellbar ist. Dies führt eventuell zu Problemen mit Auswerteskripten.</translation>
     </message>
@@ -2555,7 +2575,7 @@ Soll die entstandene Differenz auf das aktive Unterkonto gutschrieben werden?
         <translation>Autocontinue: verwende neuere lokale Version.</translation>
     </message>
     <message>
-        <location filename="xmlreader.cpp" line="278"/>
+        <location filename="xmlreader.cpp" line="280"/>
         <source>conflict detected. localid is %1 remoteid is %2</source>
         <translation>Konflikt gefunden. Lokale ID ist %1 Remote ID ist %2</translation>
     </message>
@@ -2587,7 +2607,7 @@ Soll die entstandene Differenz auf das aktive Unterkonto gutschrieben werden?
         <translation>verwende neuere lokale Version.</translation>
     </message>
     <message>
-        <location filename="xmlreader.cpp" line="294"/>
+        <location filename="xmlreader.cpp" line="296"/>
         <source>sctime: reading configuration file</source>
         <translation>sctime: Konfigurationsdatei lesen</translation>
     </message>
