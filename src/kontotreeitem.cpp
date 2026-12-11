@@ -18,16 +18,12 @@
 #include "kontotreeview.h"
 #include "kontotreeitem.h"
 
-#include <QPalette>
-
-QColor getStdBgColor(QWidget* widget) {
-  auto pal = widget->palette();
-  return pal.color(QPalette::Base);
-}
-
-QColor getStdFgColor(QWidget* widget) {
-  auto pal = widget->palette();
-  return pal.color(QPalette::WindowText);
+// An empty brush makes the view fall back to its current palette, so light/dark theme changes apply.
+// Only user-chosen background colors need an explicit, readable text color.
+static QBrush textBrushOn(const QColor& bgColor) {
+  if (!bgColor.isValid())
+    return QBrush();
+  return QBrush(bgColor.lightness() > 128 ? Qt::black : Qt::white);
 }
 
 KontoTreeItem::KontoTreeItem (QTreeWidget * parent, SCTimeXMLSettings::DefCommentDisplayModeEnum displaymode, bool sortByCommentText): QTreeWidgetItem(parent)
@@ -38,7 +34,6 @@ KontoTreeItem::KontoTreeItem (QTreeWidget * parent, SCTimeXMLSettings::DefCommen
   this->sortByCommentText=sortByCommentText;
   this->displaymode=displaymode;
   
-  m_bgColor=getStdBgColor(parent);
   setGray();
 }
 
@@ -49,7 +44,6 @@ KontoTreeItem::KontoTreeItem (QTreeWidgetItem * parent, SCTimeXMLSettings::DefCo
   hasSelectableMicroAccounts=false;
   this->sortByCommentText=sortByCommentText;
   this->displaymode=displaymode;
-  m_bgColor=getStdBgColor(parent->treeWidget());
   setGray();
 }
 
@@ -62,7 +56,6 @@ KontoTreeItem::KontoTreeItem (QTreeWidget * parent, SCTimeXMLSettings::DefCommen
   this->sortByCommentText=sortByCommentText;
   this->displaymode=displaymode;
   setGray();
-  m_bgColor=getStdBgColor(parent);
 
   this->setText(COL_ACCOUNTS, accountname);
 }
@@ -77,7 +70,6 @@ KontoTreeItem::KontoTreeItem (QTreeWidgetItem *parent, SCTimeXMLSettings::DefCom
   this->sortByCommentText=sortByCommentText;
   this->displaymode=displaymode;
   setGray();
-  m_bgColor=getStdBgColor(parent->treeWidget());
 
   this->setText(COL_ACCOUNTS, accountname);
 }
@@ -141,7 +133,7 @@ void KontoTreeItem::setGray()
     }
     else
     {
-      setForeground(columns.at(i), QBrush(getStdFgColor(this->treeWidget())));
+      setForeground(columns.at(i), textBrushOn(m_bgColor));
       isGray=false;
     }
   }
@@ -153,11 +145,9 @@ void KontoTreeItem::setBgColor(const QColor bgColor)
     m_bgColor = bgColor;
     for( int i=0; i<NUM_COLUMNS; i++ )
     {
-      if (bgColor.isValid()) {
-         setBackground(i, QBrush(bgColor));
-      } else {
-         setBackground(i, QBrush(getStdBgColor(this->treeWidget())));
-      }
+      setBackground(i, bgColor.isValid() ? QBrush(bgColor) : QBrush());
+      if (i!=COL_TIME && i!=COL_ACCOUNTABLE)
+        setForeground(i, textBrushOn(bgColor));
     }
   }
 }

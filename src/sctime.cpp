@@ -248,10 +248,6 @@ int main(int argc, char **argv ) {
      }
   );
 #endif
-#ifdef WIN32
-  // darkmode needs more testing
-  qputenv("QT_QPA_PLATFORM","windows:darkmode=0");
-#endif
   SctimeApp* app = new SctimeApp(argc, argv);  // Qt initialization
   // load translations
   QTranslator qtTranslator;
